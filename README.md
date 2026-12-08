@@ -10,38 +10,43 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+Open Fusion 360, start a new design.
+Base flange: Click Create Sketch on the top plane (XY).
+<img width="331" height="687" alt="Screenshot 2026-12-08 062901" src="https://github.com/user-attachments/assets/add36307-46d9-4672-9542-a345888d97fb" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+Draw two R60 circles with centers at (±150, 0).
+<img width="615" height="520" alt="Screenshot 2026-12-08 064736" src="https://github.com/user-attachments/assets/9e2b2123-64ac-4d5d-93cf-574f734591ea" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Join them with tangent lines on the top and bottom.
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+Trim the inside arcs and dimension it (300 between centers, R60).
+Finish Sketch, then extrude by 30.
+<img width="388" height="848" alt="Screenshot 2026-12-01 104750" src="https://github.com/user-attachments/assets/f3d0d038-e8a5-4ac1-b75b-22ae4d0dbe23" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Lug holes: Make a new sketch on the top of the flange. Draw a Ø40 circle at each lug center. Extrude them as a Cut through all.
+Arch: Make a sketch on the front plane (XZ).
+Draw a semicircle R110 centered at the origin, sitting on the base line.
+Close the profile with the base line.
+<img width="1065" height="470" alt="Screenshot 2026-11-30 215109" src="https://github.com/user-attachments/assets/bf503728-f9b4-4760-aa0d-19e8fe9d6f9c" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
+Finish Sketch, then extrude it Symmetric, 150 total, as a Join.
+Cutout: Make another sketch on the front plane. Draw a rectangle 120 wide × 60 high, centered on the origin and sitting on the base line. Extrude it as a Cut with the extent through all (Symmetric), so it goes the whole 150 depth.
+Center hole: Make a sketch on the top plane. Draw a Ø20 circle at the origin. Extrude it as a Cut, direction Both sides if needed, extent through all, so it goes through the top of the arch.
+Use Inspect > Measure to check 420, 300, 150, 110, 120, 60, 30, Ø40 and Ø20.
+Click the ViewCube Home and compare it with the front, top and right views in the drawing.
+Drawing: Go to File > New Drawing > From Design.
+<img width="1407" height="783" alt="Screenshot 2026-12-08 063035" src="https://github.com/user-attachments/assets/21584719-4172-4f37-987b-c8b5ed873f75" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+Choose the ISO standard, sheet A3, and scale 1:5 (the part is 420 long, so 1:1 won't fit).
+Place the front view first, then project the top view above it and the right view beside it.
+Add dimensions and center lines for the holes.
 
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="1920" height="1080" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/5f1d6745-977b-44c4-8053-c592e9cbe53a" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
